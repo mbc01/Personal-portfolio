@@ -464,24 +464,20 @@ main {
     grid-template-columns:
         repeat(2, 1fr);
 
-    /* Cards size to their own content, so a longer technology list on one card
-       cannot stretch its grid row and leave the other card short. */
-    align-items: start;
+    /* Compact, equally sized row cards with content-driven height. */
+    align-items: stretch;
 
     gap: 20px;
 }
 
 .project-card {
-    /* Grows to fit the longer technology list on the InvestHand card instead
-       of forcing both cards to a fixed height. min-height keeps the two cards
-       visually matched when their content is closer in length. */
-    min-height: 520px;
+    min-height: 300px;
 
     padding: 42px;
 
     display: flex;
 
-    align-items: flex-end;
+    align-items: flex-start;
 
     position: relative;
 
@@ -544,7 +540,7 @@ main {
 }
 
 .project-card h3 {
-    font-size: 42px;
+    font-size: clamp(28px, 3vw, 42px);
 
     letter-spacing: -0.04em;
 
@@ -1015,13 +1011,13 @@ main {
        ----------------------------------------------------- */
 
     .project-card {
-        min-height: 450px;
+        min-height: auto;
 
-        padding: 30px;
+        padding: 24px;
     }
 
     .project-card h3 {
-        font-size: 36px;
+        font-size: clamp(26px, 8vw, 36px);
     }
 
 
@@ -1182,4 +1178,29 @@ main {
             translateY(0);
     }
 
+}
+
+/* Portfolio refresh: preserve the dark theme and keep mobile rendering inexpensive. */
+.section { scroll-margin-top: 80px; }
+.project-card p.project-status { color: var(--accent); font-size: 12px; font-weight: 600; margin-bottom: 12px; }
+.project-number { color: var(--text-secondary); }
+.project-card h3 { overflow-wrap: anywhere; line-height: 1.15; }
+.additional-heading { margin: 48px 0 20px; font-size: clamp(24px, 4vw, 36px); }
+.hero-status { color: var(--text-secondary); }
+.status-indicator { animation: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 700px) {
+    .site-header { background: var(--background); backdrop-filter: none; }
+    .navbar { gap: 10px; }
+    .header-social { display: none; }
+    .menu-toggle { flex-shrink: 0; }
+    .logo { line-height: 1.35; }
+    .project-card:hover { transform: none; }
+    .section { scroll-margin-top: 70px; }
+    .hero h1 { font-size: clamp(38px, 12vw, 64px); }
+    .nav-links.active { max-height: calc(100dvh - 70px); overflow-y: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

@@ -16,7 +16,7 @@ Personal portfolio showcasing my work in software development, backend systems, 
 
 ## Website
 
-- [Live portfolio](https://samson-mumba.vercel.app/)
+- [Live portfolio](https://samsonmumba.dev/)
 - Built with static HTML, CSS and JavaScript; hosted on Vercel.
 - Open `index.html` locally or run `python3 -m http.server 8000` from the repository root to preview.
 

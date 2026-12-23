@@ -1,112 +1,27 @@
-# Personal Portfolio
+# Samson Chibau Mumba — Personal Portfolio
 
-My personal portfolio website showcasing my journey, projects, skills, and interests in **Software Development, Artificial Intelligence, and DevOps**.
+Personal portfolio showcasing my work in software development, backend systems, applied machine learning, and technology education. I am a final-year Computer Science student at Mulungushi University and founder of GetGo Code.
 
-## About
+## Selected projects
 
-I am a Computer Scientist passionate about building practical software solutions and continuously expanding my knowledge in modern technologies.
+- **GetGo Code** — Founded and launched a Zambian technology education initiative offering practical programming and generative AI lessons. Built learner authentication, progress tracking and a role-based review and publishing workflow. [Visit live website](https://getgocode.tech/)
+- **MedFlow (MediFlow AI)** — Hospital resource decision support for bed allocation and operating theatre scheduling. Combines surgery-duration prediction, constraint optimisation and human approval.
+- **Datheon ML & Data Science** — Built classification, regression, churn and sentiment experiments, with reproducible notebooks, model evaluation and an interactive Model Lab. [View project](https://github.com/mbc01/Datheon_Machine_Learning_and_Data_Science_Internship)
+- **MedQueue** — Role-based clinic queue and appointment management prototype, with patient registration, scheduling and queue workflows across backend and Android applications.
+- **IProcure** — Developing supplier and catalogue management, buyer discovery and comparison, role-based access and audit events.
+- **Personal Portfolio** — A lightweight and responsive website showcasing my technical work, skills and interests, built without a frontend framework. [View source](https://github.com/mbc01/Personal-portfolio)
+- **InvestHand** — Backend services for group investment management: members, contributions, payment transactions, monthly obligations and allocation of payments. [View project](https://github.com/mbc01/InvestHand)
+- **Hack4Dev** — Explored satellite-derived building age classification and transfer between geographic contexts, with documented reproducible experiments. [View experiments](https://github.com/mbc01/Building-Age-Classification-Hack4Dev-2026)
+- **University Event Car Park Allocation** — Contributed to requirements and design/test documentation for a proposed event parking system that distinguishes priority attendees from ordinary attendees.
 
-My current focus is on:
+## Website
 
-* **Software Development**
-* **Backend Engineering**
-* **Artificial Intelligence & AI Engineering**
-* **DevOps & Cloud Technologies**
-* **Databases and System Design**
+- [Live portfolio](https://samson-mumba.vercel.app/)
+- Built with static HTML, CSS and JavaScript; hosted on Vercel.
+- Open `index.html` locally or run `python3 -m http.server 8000` from the repository root to preview.
 
-This portfolio serves as a central place to showcase the projects I build, the technologies I work with, and my growth as a developer.
+## Connect
 
-## Projects
-
-### MedQueue
-
-An AI-powered healthcare management system designed to improve patient flow and healthcare facility operations.
-
-**Technologies:**
-
-* Java
-* Spring Boot
-* PostgreSQL
-* Android
-* AI
-
-### InvestHand
-
-A group investment and contribution management system designed to help groups track members, contributions, shares, investments, and business activities.
-
-**Technologies:**
-
-* Java
-* Spring Boot
-* PostgreSQL
-* Android
-
-More projects will be added as I continue building and learning.
-
-## Technologies & Skills
-
-### Software Development
-
-* Java
-* Python
-* JavaScript
-* HTML
-* CSS
-* Android Development
-
-### Backend & Databases
-
-* Spring Boot
-* REST APIs
-* PostgreSQL
-* Database Design
-
-### AI & Machine Learning
-
-* Python
-* Artificial Intelligence
-* AI Engineering
-* Exploring Machine Learning and LLM technologies
-
-### DevOps & Infrastructure
-
-* Linux
-* Git & GitHub
-* Docker
-* CI/CD
-* Cloud Computing
-* Networking
-
-## Tech Stack
-
-This portfolio is built using:
-
-* HTML
-* CSS
-* JavaScript
-
-The website is deployed using **Vercel**.
-
-## Connect With Me
-
-* **GitHub:** [mbc01](https://github.com/mbc01)
-* **LinkedIn:** [Samson Chibau Mumba](https://www.linkedin.com/in/samson-chibau-mumba-97b5b8396/)
-* **Email:** [samsonmbc@gmail.com](mailto:samsonmbc@gmail.com)
-
-## My Journey
-
-I started my journey in Computer Science with an interest in software development and gradually expanded my focus toward backend engineering, databases, artificial intelligence, and DevOps.
-
-I am continuously learning, building projects, experimenting with new technologies, and improving my engineering skills.
-
-> **Build. Learn. Break. Fix. Repeat.**
-
----
-
-### Portfolio
-
-🌐 **Live Website:** https://samson-mumba.vercel.app
-
----
-
-**© 2026 Samson Chibau Mumba**
+- [GitHub](https://github.com/mbc01)
+- [LinkedIn](https://www.linkedin.com/in/samson-chibau-mumba-97b5b8396/)
+- [Email](mailto:samsonmbc@gmail.com)
